@@ -4,9 +4,9 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation)
 - [Docker & Docker Compose](Docker-&-Docker-Compose)
-- [Deployment Guide](Deployment-Guide)
+- [Deployment Guide](Deployment)
 
 ---
 
@@ -66,8 +66,6 @@
 ## 🤝 Community
 
 - [Contributing](Contributing)
-- [Changelog](Changelog)
-- [FAQ](FAQ)
 
 ---
 
