@@ -12,7 +12,7 @@
 
 ## Architecture
 
-- [High-Level Architecture](High-Level Architecture)
+- [High-Level Architecture](High--Level-Architecture)
 - [Backend Architecture](Backend-Architecture)
 - [Frontend Architecture](Frontend-Architecture)
 - [Database Design](Database-Design)
