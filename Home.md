@@ -1,4 +1,4 @@
-# 🛒 ReadyBuy Wiki
+# ReadyBuy Wiki
 
 Welcome to the official documentation for **ReadyBuy**, an enterprise-grade e-commerce platform built with the MERN stack.
 
@@ -6,7 +6,7 @@ This wiki provides comprehensive documentation covering the project's architectu
 
 ---
 
-# 📖 About ReadyBuy
+# About ReadyBuy
 
 ReadyBuy is designed to demonstrate how a modern e-commerce platform can be built using scalable software engineering practices rather than focusing solely on CRUD functionality.
 
@@ -21,7 +21,7 @@ The project emphasizes:
 
 ---
 
-# ✨ Features
+# Features
 
 ## Customer Features
 
@@ -62,7 +62,7 @@ The project emphasizes:
 
 ---
 
-# 🏗 Architecture Overview
+# Architecture Overview
 
 ```
                     React Frontend
@@ -84,7 +84,7 @@ For a detailed explanation, visit:
 
 ---
 
-# 📚 Documentation
+# Documentation
 
 ## Getting Started
 
@@ -139,7 +139,7 @@ For a detailed explanation, visit:
 
 ---
 
-# 🎯 Project Goals
+# Project Goals
 
 ReadyBuy aims to demonstrate:
 
@@ -154,7 +154,7 @@ ReadyBuy aims to demonstrate:
 
 ---
 
-# 🚀 Technology Stack
+# Technology Stack
 
 | Layer | Technology |
 |--------|------------|
@@ -170,16 +170,16 @@ ReadyBuy aims to demonstrate:
 
 ---
 
-# 🧭 Wiki Navigation
+# Wiki Navigation
 
-## 🚀 Getting Started
+## Getting Started
 
 - Installation
 - Environment Variables
 - Docker
 - Deployment
 
-## 🏗 Architecture
+## Architecture
 
 - High-Level Architecture
 - Backend Architecture
@@ -187,7 +187,7 @@ ReadyBuy aims to demonstrate:
 - Database Design
 - Folder Structure
 
-## 📦 Modules
+## Modules
 
 - Authentication
 - Products
@@ -198,13 +198,13 @@ ReadyBuy aims to demonstrate:
 - Coupons
 - Admin Dashboard
 
-## ⚙ Infrastructure
+## Infrastructure
 
 - Redis
 - RabbitMQ
 - Cloudinary
 
-## 📈 Engineering
+## Engineering
 
 - Performance
 - Security
@@ -215,7 +215,7 @@ ReadyBuy aims to demonstrate:
 
 ---
 
-# 🤝 Contributing
+# Contributing
 
 Contributions are always welcome.
 
@@ -223,6 +223,6 @@ Please read the **Contributing Guide** before submitting pull requests.
 
 ---
 
-# 📄 License
+# License
 
 ReadyBuy is released under the MIT License.
