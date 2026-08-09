@@ -1,6 +1,6 @@
-# 📚 ReadyBuy Wiki
+# ReadyBuy Wiki
 
-## 🏠 Overview
+## Overview
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
@@ -10,7 +10,7 @@
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 - [High-Level Architecture](High-Level-Architecture)
 - [Backend Architecture](Backend-Architecture)
@@ -22,7 +22,7 @@
 
 ---
 
-## ⚙️ Core Modules
+## Core Modules
 
 - [Authentication Module](Authentication-Module)
 - [User Management](User-Management)
@@ -36,7 +36,7 @@
 
 ---
 
-## 🛠️ Engineering
+## Engineering
 
 - [Security](Security)
 - [Performance Optimization](Performance-Optimization)
@@ -48,7 +48,7 @@
 
 ---
 
-## 📡 API Documentation
+## API Documentation
 
 - [API Overview](API-Overview)
 - [Authentication API](Authentication-API)
@@ -63,12 +63,12 @@
 
 ---
 
-## 🤝 Community
+## Community
 
 - [Contributing](Contributing)
 
 ---
 
-## 📜 License
+## License
 
 - [MIT License](https://github.com/Anurag-3112/ReadyBuy/blob/main/LICENSE)
