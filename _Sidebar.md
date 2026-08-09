@@ -71,4 +71,4 @@
 
 ## License
 
-- [MIT License](https://github.com/Anurag-3112/ReadyBuy/blob/main/LICENSE)
+- [MIT License](https://github.com/Anurag-3112/ReadyBuy-E-commerce/blob/main/LICENSE)
